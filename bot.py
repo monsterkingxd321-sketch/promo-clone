@@ -35,10 +35,10 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # ============= CONFIGURATION =============
-BOT_TOKEN = "8725501359:AAFAnp8Mfr89UzngyRpKBUcrFQrkYIgYGQ0"
+BOT_TOKEN = "8612749890:AAEWXkT-1LJ-Ylt28HREeqlwJLhPJx7SkqU"
 API_ID = 22091901
 API_HASH = "54b0cd5fb47a40265b197f1a110b20b8"
-ORIGINAL_ADMIN_IDS = [8104158848, 8514746265, 8104158848 ]  # Cannot be removed
+ORIGINAL_ADMIN_IDS = [8555895595]  # Cannot be removed
 
 # Folders
 SESSIONS_DIR = "phone_sessions"
